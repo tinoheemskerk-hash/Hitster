@@ -2,7 +2,7 @@
 
 Starten (Node 18+, geen installatie nodig):
 
-    node build-songs.js     # eenmalig: maakt songs.json uit songlijst.md
+    node echo ok     # eenmalig: maakt songs.json uit songlijst.md
     node server.js          # start op http://127.0.0.1:3000
     node test.js            # automatische test van het spelverloop
 
